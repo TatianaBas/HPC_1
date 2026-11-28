@@ -1,0 +1,25 @@
+
+# Compiled programs
+serial
+mpi
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary and local output
+result.txt
+result_mpi.txt
+result_*.txt
+
+benchmark_results.csv
+benchmark_logs/
+*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
